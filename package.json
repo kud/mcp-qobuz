@@ -50,14 +50,14 @@
     "access": "public"
   },
   "dependencies": {
-    "@kud/qobuz": "0.5.5",
-    "@modelcontextprotocol/sdk": "1.29.0",
-    "zod": "4.4.3"
+    "@kud/qobuz": "0.6.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@types/node": "26.0.0",
+    "@types/node": "26.6.11",
     "@vitest/coverage-v8": "4.1.9",
-    "tsx": "4.22.4",
+    "tsx": "4.23.15",
     "typescript": "6.0.3",
     "vitest": "4.1.9"
   }
